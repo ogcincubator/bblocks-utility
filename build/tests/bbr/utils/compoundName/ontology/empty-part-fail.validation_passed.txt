@@ -1,5 +1,5 @@
 Validation report for ogc.bbr.utils.compoundName.ontology - Compound Name Model
-Generated 2026-10-30T12:54:05.609739+00:00
+Generated 2026-11-30T12:03:17.531040+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -10,31 +10,34 @@ Using empty-part-fail.ttl from test resources
 
 === SHACL ===
 Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
  - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
+Validation result for _sources/compoundName/ontology/shapes.shacl: 3 violations
 
 ** Validation error **
-Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (2):
-  Constraint Violation in OrConstraintComponent (http://www.w3.org/ns/shacl#OrConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :NamePartShape
-  	Focus Node: [ com:namePartType nametype:Stamp ]
-  	Value Node: [ com:namePartType nametype:Stamp ]
-  	Message: A name part must have a label, a reference, or both
-  Constraint Violation in NodeConstraintComponent (http://www.w3.org/ns/shacl#NodeConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-hasPart
-  	Focus Node: [ dct:hasPart [ com:namePartType nametype:Stamp ] ; rdfs:label Literal("IS II") ]
-  	Value Node: [ com:namePartType nametype:Stamp ]
-  	Result Path: dct:hasPart
-  	Message: Value does not conform to Shape :NamePartShape
-  
+Violation (sh:NodeConstraintComponent):
+  Source shape: :CompoundName-hasPart
+  Focus node: _:n21453738088048c4b9aae4e2f8f865c6b1
+  Result path: dct:hasPart
+  Value: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Message: Value does not conform to Shape :NamePartShape. See details for more information.
+
+** Validation error **
+Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Value: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Message: A name part must have a label, a reference, or both
+
+** Validation error **
+Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Value: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Message: A name part must have a label, a reference, or both
 Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: ex:lot1/com:name/dct:hasPart
  - Shape :CompoundNameShape: ex:lot1/com:name
+ - Shape :NamePartShape: ex:lot1/com:name/dct:hasPart
 
 === End SHACL ===
 

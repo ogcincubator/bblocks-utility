@@ -1,5 +1,5 @@
 Validation report for ogc.bbr.utils.compoundName.ontology - Compound Name Model
-Generated 2026-10-30T12:54:05.768237+00:00
+Generated 2026-11-30T12:03:17.699604+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -10,34 +10,20 @@ Using subclass-part-not-in-label-fail.ttl from test resources
 
 === SHACL ===
 Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
  - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
+Validation result for _sources/compoundName/ontology/shapes.shacl: 1 violation
 
 ** Validation error **
-Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-partsInLabel
-  	Focus Node: ex:plan1
-  	Value Node: Literal("DP 4444")
-  	Result Path: rdfs:label
-  	Source Constraint: [ sh:message Literal("Name parts must exist in label if present") ; sh:prefixes :prefixes ; sh:select Literal("
-          SELECT $this (rdfs:label AS ?path) ?value
-          WHERE {
-            $this dct:hasPart ?p .
-            $this rdfs:label ?label .
-            ?p rdfs:label ?value
-            FILTER ( ! CONTAINS( LCASE(?label), LCASE(?value)) )
-          }
-          ") ]
-  	Message: Name parts must exist in label if present
-  
+Violation (sh:SPARQLConstraintComponent):
+  Source shape: :CompoundName-partsInLabel
+  Focus node: ex:plan1
+  Result path: rdfs:label
+  Value: "DP 4444"
+  Message: Name parts must exist in label if present
 Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: *none*
  - Shape :CompoundNameShape: ex:plan1
+ - Shape :NamePartShape: *none*
 
 === End SHACL ===
 

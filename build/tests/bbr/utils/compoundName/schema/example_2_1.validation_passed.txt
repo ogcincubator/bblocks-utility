@@ -1,5 +1,5 @@
 Validation report for ogc.bbr.utils.compoundName.schema - Compound Name
-Generated 2026-10-30T12:54:06.280954+00:00
+Generated 2026-11-30T12:03:18.219896+00:00
 === Files ===
 Using examples/coderefs.json from examples
 JSON-LD context is present - uplifting
@@ -13,15 +13,12 @@ Validation passed
 
 === SHACL ===
 Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
  - /github/workspace/_sources/compoundName/ontology/ontology.ttl
-Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
+Validation result for _sources/compoundName/ontology/shapes.shacl: no results
 Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: _:Nc699b3e407f84fd2ac908ed3a970416f,_:Ne06d9646f05e43208b5a87bf7ff6cc31
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: _:Nc58b9f3fba184c449ada0a7de68fdf3c,_:N6f73ffa45ca24952865b0e4e058e86f1
 
 === End SHACL ===
 

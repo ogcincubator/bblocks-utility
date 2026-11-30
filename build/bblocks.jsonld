@@ -110,6 +110,10 @@
         "@id": "prof:isProfileOf",
         "@type": "@id"
       },
+      "isDescribedBy": {
+        "@id": "http://www.iana.org/assignments/relation/describedby",
+        "@type": "@id"
+      },
       "hasFormat": {
         "@id": "dct:hasFormat",
         "@type": "@id"
@@ -164,10 +168,6 @@
         "@id": "prof:hasResource",
         "@type": "@id"
       },
-      "rdfData": {
-        "@id": "prof:hasResource",
-        "@type": "@id"
-      },
       "links": {
         "@id": "prof:hasResource",
         "@context": "https://opengeospatial.github.io/bblocks/annotated-schemas/ogc-utils/json-link/context.jsonld"
@@ -196,6 +196,9 @@
           "validation": "role:validation",
           "vocabulary": "role:vocabulary",
           "data": "role:data",
+          "requirements": "role:requirements",
+          "terms": "role:terms",
+          "references": "role:references",
           "ref": {
             "@id": "prof:hasArtifact",
             "@type": "@id"
@@ -213,12 +216,12 @@
   "name": "Building Blocks - Utility Building Blocks",
   "abstract": "General purpose patterns for reuse\n",
   "description": "Things that are common, but not scoped OGC.  Labelling - such as different forms of multi-part and multilingual labels\n",
-  "modified": "2026-10-30T12:54:03.932619",
+  "modified": "2026-11-30T12:03:16.471315",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"862052921203373f8136e6f464e0dfdd693e79f5",
-      "shortCommitId": "\"862052",
-      "date": "2026-10-26T21:53:11+00:00\""
+      "commitId": "93d81e4c6ce1e9d6f3e8f2d6280ccfef2b790574",
+      "shortCommitId": "93d81e4",
+      "date": "2026-11-30T11:51:49+00:00"
     }
   },
   "gitRepository": "https://github.com/ogcincubator/bblocks-utility",
@@ -325,8 +328,8 @@
       "ldContext": null,
       "schema": null,
       "openAPIDocument": null,
-      "rdfData": [],
       "isProfileOf": null,
+      "isDescribedBy": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-utility/"
       }
@@ -341,7 +344,7 @@
       "itemClass": "schema",
       "register": "icsm-csdm",
       "version": "0.1",
-      "dateOfLastChange": "2026-10-30",
+      "dateOfLastChange": "2026-10-26",
       "link": "https://github.com/icsm-au/3d-csdm-schema",
       "sources": [
         {
@@ -419,8 +422,8 @@
       "skos:prefLabel": "Compound Name",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
+      "isDescribedBy": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-utility/"
       }

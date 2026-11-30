@@ -9,6 +9,14 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
         <style>
+            .entry-message.text-warning-emphasis,
+            .entry-message.text-danger {
+                border-left: 3px solid var(--bs-warning);
+                padding-left: .4rem;
+            }
+            .entry-message.text-danger {
+                border-left-color: var(--bs-danger);
+            }
             .entry-message {
                 white-space: pre-wrap;
                 font-size: 80%;
@@ -64,7 +72,7 @@
     <body>
         <div class="container">
             <h1 class="title">Building blocks validation report</h1>
-            <small class="datetime">Generated at 2026-10-30T12:54:06.299891+00:00</small>
+            <small class="datetime">Generated at 2026-11-30T12:03:18.235735+00:00</small>
                 <p class="summary fw-semibold text-success">
                     Number of passing building blocks: 2 / 2 (100%)
                 </p>
@@ -118,40 +126,50 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using empty-part-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (2):
-  Constraint Violation in OrConstraintComponent (http://www.w3.org/ns/shacl#OrConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :NamePartShape
-  	Focus Node: [ com:namePartType nametype:Stamp ]
-  	Value Node: [ com:namePartType nametype:Stamp ]
-  	Message: A name part must have a label, a reference, or both
-  Constraint Violation in NodeConstraintComponent (http://www.w3.org/ns/shacl#NodeConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-hasPart
-  	Focus Node: [ dct:hasPart [ com:namePartType nametype:Stamp ] ; rdfs:label Literal(&quot;IS II&quot;) ]
-  	Value Node: [ com:namePartType nametype:Stamp ]
-  	Result Path: dct:hasPart
-  	Message: Value does not conform to Shape :NamePartShape
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 3 violations</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:NodeConstraintComponent):
+  Source shape: :CompoundName-hasPart
+  Focus node: _:n21453738088048c4b9aae4e2f8f865c6b1
+  Result path: dct:hasPart
+  Value: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Message: Value does not conform to Shape :NamePartShape. See details for more information.</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Value: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Message: A name part must have a label, a reference, or both</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Value: _:n21453738088048c4b9aae4e2f8f865c6b2
+  Message: A name part must have a label, a reference, or both</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: ex:lot1/com:name/dct:hasPart
  - Shape :CompoundNameShape: ex:lot1/com:name
+ - Shape :NamePartShape: ex:lot1/com:name/dct:hasPart
 </div>
                                                     </div>
                                                 </div>
@@ -180,43 +198,36 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using part-not-in-label-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-partsInLabel
-  	Focus Node: [ dct:hasPart [ rdfs:label Literal(&quot;DP 4444&quot;) ], [ rdfs:label Literal(&quot;IS II&quot;) ] ; rdfs:label Literal(&quot;IS II - DP 3333&quot;) ]
-  	Value Node: Literal(&quot;DP 4444&quot;)
-  	Result Path: rdfs:label
-  	Source Constraint: [ sh:message Literal(&quot;Name parts must exist in label if present&quot;) ; sh:prefixes :prefixes ; sh:select Literal(&quot;
-          SELECT $this (rdfs:label AS ?path) ?value
-          WHERE {
-            $this dct:hasPart ?p .
-            $this rdfs:label ?label .
-            ?p rdfs:label ?value
-            FILTER ( ! CONTAINS( LCASE(?label), LCASE(?value)) )
-          }
-          &quot;) ]
-  	Message: Name parts must exist in label if present
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 1 violation</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:SPARQLConstraintComponent):
+  Source shape: :CompoundName-partsInLabel
+  Focus node: _:nd9614a3964bf44c69f6b69674fca97a2b1
+  Result path: rdfs:label
+  Value: &quot;DP 4444&quot;
+  Message: Name parts must exist in label if present</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: *none*
  - Shape :CompoundNameShape: ex:lot1/com:name
+ - Shape :NamePartShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -245,40 +256,50 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using standalone-empty-part-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (2):
-  Constraint Violation in OrConstraintComponent (http://www.w3.org/ns/shacl#OrConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :NamePartShape
-  	Focus Node: [ com:namePartType nametype:number ]
-  	Value Node: [ com:namePartType nametype:number ]
-  	Message: A name part must have a label, a reference, or both
-  Constraint Violation in NodeConstraintComponent (http://www.w3.org/ns/shacl#NodeConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-hasPart
-  	Focus Node: [ dct:hasPart [ com:namePartType nametype:number ] ; rdfs:label Literal(&quot;Albany Town Lot 57&quot;) ]
-  	Value Node: [ com:namePartType nametype:number ]
-  	Result Path: dct:hasPart
-  	Message: Value does not conform to Shape :NamePartShape
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 3 violations</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:NodeConstraintComponent):
+  Source shape: :CompoundName-hasPart
+  Focus node: _:ne31c28823318417fa44ac2d003028d99b1
+  Result path: dct:hasPart
+  Value: _:ne31c28823318417fa44ac2d003028d99b2
+  Message: Value does not conform to Shape :NamePartShape. See details for more information.</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:ne31c28823318417fa44ac2d003028d99b2
+  Value: _:ne31c28823318417fa44ac2d003028d99b2
+  Message: A name part must have a label, a reference, or both</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:ne31c28823318417fa44ac2d003028d99b2
+  Value: _:ne31c28823318417fa44ac2d003028d99b2
+  Message: A name part must have a label, a reference, or both</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: _:nf9adaa5921ed40a690e10265ce6fcb8ab2
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: _:ne31c28823318417fa44ac2d003028d99b2
 </div>
                                                     </div>
                                                 </div>
@@ -307,43 +328,36 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using standalone-part-not-in-label-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-partsInLabel
-  	Focus Node: [ dct:hasPart [ com:namePartType nametype:number ; rdfs:label Literal(&quot;Lot 7&quot;) ] ; rdfs:label Literal(&quot;Albany Town Lot 57&quot;) ]
-  	Value Node: Literal(&quot;Lot 7&quot;)
-  	Result Path: rdfs:label
-  	Source Constraint: [ sh:message Literal(&quot;Name parts must exist in label if present&quot;) ; sh:prefixes :prefixes ; sh:select Literal(&quot;
-          SELECT $this (rdfs:label AS ?path) ?value
-          WHERE {
-            $this dct:hasPart ?p .
-            $this rdfs:label ?label .
-            ?p rdfs:label ?value
-            FILTER ( ! CONTAINS( LCASE(?label), LCASE(?value)) )
-          }
-          &quot;) ]
-  	Message: Name parts must exist in label if present
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 1 violation</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:SPARQLConstraintComponent):
+  Source shape: :CompoundName-partsInLabel
+  Focus node: _:n17fc78217c714da6a18aec49ed90ca01b1
+  Result path: rdfs:label
+  Value: &quot;Lot 7&quot;
+  Message: Name parts must exist in label if present</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: _:ne230b3a7c8d4480b88ca8f824ff8b29db2
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: _:n17fc78217c714da6a18aec49ed90ca01b2
 </div>
                                                     </div>
                                                 </div>
@@ -372,43 +386,36 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using subclass-part-not-in-label-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-partsInLabel
-  	Focus Node: ex:plan1
-  	Value Node: Literal(&quot;DP 4444&quot;)
-  	Result Path: rdfs:label
-  	Source Constraint: [ sh:message Literal(&quot;Name parts must exist in label if present&quot;) ; sh:prefixes :prefixes ; sh:select Literal(&quot;
-          SELECT $this (rdfs:label AS ?path) ?value
-          WHERE {
-            $this dct:hasPart ?p .
-            $this rdfs:label ?label .
-            ?p rdfs:label ?value
-            FILTER ( ! CONTAINS( LCASE(?label), LCASE(?value)) )
-          }
-          &quot;) ]
-  	Message: Name parts must exist in label if present
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 1 violation</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:SPARQLConstraintComponent):
+  Source shape: :CompoundName-partsInLabel
+  Focus node: ex:plan1
+  Result path: rdfs:label
+  Value: &quot;DP 4444&quot;
+  Message: Name parts must exist in label if present</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: *none*
  - Shape :CompoundNameShape: ex:plan1
+ - Shape :NamePartShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -437,40 +444,50 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using subproperty-chain-empty-part-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (2):
-  Constraint Violation in OrConstraintComponent (http://www.w3.org/ns/shacl#OrConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :NamePartShape
-  	Focus Node: [ com:namePartType nametype:Stamp ]
-  	Value Node: [ com:namePartType nametype:Stamp ]
-  	Message: A name part must have a label, a reference, or both
-  Constraint Violation in NodeConstraintComponent (http://www.w3.org/ns/shacl#NodeConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-hasPart
-  	Focus Node: [ dct:hasPart [ com:namePartType nametype:Stamp ] ; rdfs:label Literal(&quot;IS II&quot;) ]
-  	Value Node: [ com:namePartType nametype:Stamp ]
-  	Result Path: dct:hasPart
-  	Message: Value does not conform to Shape :NamePartShape
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 3 violations</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:NodeConstraintComponent):
+  Source shape: :CompoundName-hasPart
+  Focus node: _:n49ccb68f62354f49b2664841e56fdf61b1
+  Result path: dct:hasPart
+  Value: _:n49ccb68f62354f49b2664841e56fdf61b2
+  Message: Value does not conform to Shape :NamePartShape. See details for more information.</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:n49ccb68f62354f49b2664841e56fdf61b2
+  Value: _:n49ccb68f62354f49b2664841e56fdf61b2
+  Message: A name part must have a label, a reference, or both</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:OrConstraintComponent):
+  Source shape: :NamePartShape
+  Focus node: _:n49ccb68f62354f49b2664841e56fdf61b2
+  Value: _:n49ccb68f62354f49b2664841e56fdf61b2
+  Message: A name part must have a label, a reference, or both</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: ex:lot1/ex:registeredName/dct:hasPart
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: ex:lot1/ex:registeredName/dct:hasPart
 </div>
                                                     </div>
                                                 </div>
@@ -499,43 +516,36 @@
                                                                     <div class="font-monospace subsection-title mt-2">General</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-general ">Test was expected to fail and it did.</div>
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using subproperty-part-not-in-label-fail.ttl from test resources</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl text-danger">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: :CompoundName-partsInLabel
-  	Focus Node: [ dct:hasPart [ rdfs:label Literal(&quot;DP 4444&quot;) ], [ rdfs:label Literal(&quot;IS II&quot;) ] ; rdfs:label Literal(&quot;IS II - DP 3333&quot;) ]
-  	Value Node: Literal(&quot;DP 4444&quot;)
-  	Result Path: rdfs:label
-  	Source Constraint: [ sh:message Literal(&quot;Name parts must exist in label if present&quot;) ; sh:prefixes :prefixes ; sh:select Literal(&quot;
-          SELECT $this (rdfs:label AS ?path) ?value
-          WHERE {
-            $this dct:hasPart ?p .
-            $this rdfs:label ?label .
-            ?p rdfs:label ?value
-            FILTER ( ! CONTAINS( LCASE(?label), LCASE(?value)) )
-          }
-          &quot;) ]
-  	Message: Name parts must exist in label if present
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: 1 violation</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:SPARQLConstraintComponent):
+  Source shape: :CompoundName-partsInLabel
+  Focus node: _:nbd7738a3cac247ffb0775d1bbe3b7f16b1
+  Result path: rdfs:label
+  Value: &quot;DP 4444&quot;
+  Message: Name parts must exist in label if present</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: *none*
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -563,28 +573,31 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using example_1_1.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle compound-name.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle compound-name.ttl kept as provided</div>
                                                                     <div class="font-monospace subsection-title mt-2">Turtle</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-turtle ">Prefixes are defined for com, dct, rdfs, ex, nametype, namerefs</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: ex:lot1/com:name/dct:hasPart,ex:lot1/com:name/dct:hasPart
  - Shape :CompoundNameShape: ex:lot1/com:name
+ - Shape :NamePartShape: ex:lot1/com:name/dct:hasPart,ex:lot1/com:name/dct:hasPart
 </div>
                                                     </div>
                                                 </div>
@@ -612,28 +625,31 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using example_2_1.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle compound-name-subclass.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle compound-name-subclass.ttl kept as provided</div>
                                                                     <div class="font-monospace subsection-title mt-2">Turtle</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-turtle ">Prefixes are defined for com, dct, rdfs, ex, nametype, namerefs</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: ex:plan1/dct:hasPart,ex:plan1/dct:hasPart
  - Shape :CompoundNameShape: ex:plan1
+ - Shape :NamePartShape: ex:plan1/dct:hasPart,ex:plan1/dct:hasPart
 </div>
                                                     </div>
                                                 </div>
@@ -661,28 +677,31 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using example_3_1.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle compound-name-subproperty.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle compound-name-subproperty.ttl kept as provided</div>
                                                                     <div class="font-monospace subsection-title mt-2">Turtle</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-turtle ">Prefixes are defined for com, dct, rdfs, ex, nametype, namerefs</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: ex:lot1/ex:officialName/dct:hasPart
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: ex:lot1/ex:officialName/dct:hasPart
 </div>
                                                     </div>
                                                 </div>
@@ -735,32 +754,37 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/strings.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: _:N49b7612832dc4f16bd12fa33084a11ec,_:N8a06e7fb077342beac2f102ea54723cb
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: _:N5a88b47a9f084207a894670da23bda4a,_:Nf696c1c278ae4b06afc1cb50e85a3e14
 </div>
                                                     </div>
                                                 </div>
@@ -788,32 +812,37 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/coderefs.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_2_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_2_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl
- - /github/workspace/_sources/compoundName/ontology/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
+ - /github/workspace/_sources/compoundName/ontology/ontology.ttl
+ - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for _sources/compoundName/ontology/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/compoundName/ontology/shapes.shacl:
- - Shape :NamePartShape: _:Nc699b3e407f84fd2ac908ed3a970416f,_:Ne06d9646f05e43208b5a87bf7ff6cc31
  - Shape :CompoundNameShape: *none*
+ - Shape :NamePartShape: _:Nc58b9f3fba184c449ada0a7de68fdf3c,_:N6f73ffa45ca24952865b0e4e058e86f1
 </div>
                                                     </div>
                                                 </div>

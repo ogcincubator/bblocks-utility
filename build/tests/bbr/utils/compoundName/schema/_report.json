@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.bbr.utils.compoundName.schema - Compound Name",
   "bblockName": "Compound Name",
   "bblockId": "ogc.bbr.utils.compoundName.schema",
-  "generated": "2026-10-30T12:54:06.281074+00:00",
+  "generated": "2026-11-30T12:03:18.219987+00:00",
   "result": true,
   "items": [
     {
@@ -16,6 +16,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -64,30 +65,30 @@
           "entries": [
             {
               "isError": false,
-              "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl\n - /github/workspace/_sources/compoundName/ontology/ontology.ttl"
+              "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - /github/workspace/_sources/compoundName/ontology/ontology.ttl\n - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/compoundName/ontology/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/compoundName/ontology/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/compoundName/ontology/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/compoundName/ontology/shapes.shacl",
               "focusNodes": {
-                ":NamePartShape": {
-                  "nodes": [
-                    "_:N49b7612832dc4f16bd12fa33084a11ec",
-                    "_:N8a06e7fb077342beac2f102ea54723cb"
-                  ]
-                },
                 ":CompoundNameShape": {
                   "nodes": []
+                },
+                ":NamePartShape": {
+                  "nodes": [
+                    "_:N5a88b47a9f084207a894670da23bda4a",
+                    "_:Nf696c1c278ae4b06afc1cb50e85a3e14"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/compoundName/ontology/shapes.shacl:\n - Shape :NamePartShape: _:N49b7612832dc4f16bd12fa33084a11ec,_:N8a06e7fb077342beac2f102ea54723cb\n - Shape :CompoundNameShape: *none*\n"
+              "message": "Focus nodes for _sources/compoundName/ontology/shapes.shacl:\n - Shape :CompoundNameShape: *none*\n - Shape :NamePartShape: _:N5a88b47a9f084207a894670da23bda4a,_:Nf696c1c278ae4b06afc1cb50e85a3e14\n"
             }
           ]
         }
@@ -104,6 +105,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -152,30 +154,30 @@
           "entries": [
             {
               "isError": false,
-              "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl\n - /github/workspace/_sources/compoundName/ontology/ontology.ttl"
+              "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - /github/workspace/_sources/compoundName/ontology/ontology.ttl\n - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/compoundName/ontology/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/compoundName/ontology/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/compoundName/ontology/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/compoundName/ontology/shapes.shacl",
               "focusNodes": {
-                ":NamePartShape": {
-                  "nodes": [
-                    "_:Nc699b3e407f84fd2ac908ed3a970416f",
-                    "_:Ne06d9646f05e43208b5a87bf7ff6cc31"
-                  ]
-                },
                 ":CompoundNameShape": {
                   "nodes": []
+                },
+                ":NamePartShape": {
+                  "nodes": [
+                    "_:Nc58b9f3fba184c449ada0a7de68fdf3c",
+                    "_:N6f73ffa45ca24952865b0e4e058e86f1"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/compoundName/ontology/shapes.shacl:\n - Shape :NamePartShape: _:Nc699b3e407f84fd2ac908ed3a970416f,_:Ne06d9646f05e43208b5a87bf7ff6cc31\n - Shape :CompoundNameShape: *none*\n"
+              "message": "Focus nodes for _sources/compoundName/ontology/shapes.shacl:\n - Shape :CompoundNameShape: *none*\n - Shape :NamePartShape: _:Nc58b9f3fba184c449ada0a7de68fdf3c,_:N6f73ffa45ca24952865b0e4e058e86f1\n"
             }
           ]
         }
@@ -183,6 +185,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 2,
     "passed": 2,
